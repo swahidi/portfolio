@@ -1,0 +1,26 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+header, footer {
+    background: #222;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    justify-content: center;
+}
+nav a {
+    color: #007bff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+.project {
+    background: #fff;
+    margin: 1em 0;
+    padding: 1em;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
